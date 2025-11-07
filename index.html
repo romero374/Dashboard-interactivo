@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Interactivo</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>📊 Dashboard Interactivo</h1>
+  </header>
+
+  <main class="dashboard-container">
+    <section class="filters">
+      <h2>Filtros</h2>
+      <div class="filter-group">
+        <label for="year">Año:</label>
+        <select id="year">
+          <option value="2023">2023</option>
+          <option value="2024" selected>2024</option>
+          <option value="2025">2025</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="category">Categoría:</label>
+        <select id="category">
+          <option value="ventas">Ventas</option>
+          <option value="gastos">Gastos</option>
+          <option value="beneficios">Beneficios</option>
+        </select>
+      </div>
+      <button id="applyFilters">Aplicar</button>
+    </section>
+
+    <section class="charts">
+      <div class="chart-card">
+        <h3>Gráfico de Barras</h3>
+        <canvas id="barChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h3>Gráfico de Líneas</h3>
+        <canvas id="lineChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h3>Gráfico de Pastel</h3>
+        <canvas id="pieChart"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desarrollado por <strong>Tú</strong> 🧠 | Proyecto Nivel 4</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
